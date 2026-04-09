@@ -1,0 +1,224 @@
+[
+  {
+    "id": "IS-MOCK-DEMO-001",
+    "orderNumber": "ISMOCK7K2A",
+    "createdAt": "2026-04-05T10:15:00.000Z",
+    "updatedAt": "2026-04-06T09:00:00.000Z",
+    "status": "em_separacao",
+    "customer": {
+      "name": "Maria Silva Santos",
+      "email": "maria.silva@email.com",
+      "phone": "(11) 98765-4321",
+      "cpf": "123.456.789-00",
+      "isPJ": false
+    },
+    "shippingAddress": {
+      "cep": "01310-100",
+      "street": "Avenida Paulista",
+      "number": "1000",
+      "complement": "Sala 42",
+      "neighborhood": "Bela Vista",
+      "city": "São Paulo",
+      "state": "SP"
+    },
+    "shipping": {
+      "type": "Frete Grátis",
+      "price": 0,
+      "estimatedDays": "10 a 15 dias úteis"
+    },
+    "payment": {
+      "method": "credit",
+      "installments": 12,
+      "cardLast4": "4242",
+      "cardBrand": "Cartão"
+    },
+    "items": [
+      {
+        "productId": "kit-solar-5kwh-residencial",
+        "name": "Kit Solar 5kWh Residencial",
+        "brand": "Canadian Solar",
+        "image": "/products/kit-5kwh.jpg",
+        "unitPrice": 8490,
+        "quantity": 1,
+        "power": "5kWh",
+        "category": "residencial"
+      }
+    ],
+    "pricing": {
+      "subtotal": 8490,
+      "discount": 0,
+      "couponCode": null,
+      "shipping": 0,
+      "pixDiscount": 0,
+      "total": 8490
+    },
+    "timeline": [
+      {
+        "id": "t1",
+        "at": "2026-04-05T10:15:00.000Z",
+        "title": "Pedido registrado",
+        "description": "Recebemos seu pedido e enviamos a confirmação por e-mail."
+      },
+      {
+        "id": "t2",
+        "at": "2026-04-05T10:16:00.000Z",
+        "title": "Pagamento aprovado",
+        "description": "Transação no cartão concluída com sucesso."
+      },
+      {
+        "id": "t3",
+        "at": "2026-04-06T09:00:00.000Z",
+        "title": "Em separação",
+        "description": "Equipe está conferindo e embalando os itens."
+      }
+    ]
+  },
+  {
+    "id": "IS-MOCK-DEMO-002",
+    "orderNumber": "ISMOCK3K9B",
+    "createdAt": "2026-04-07T16:45:00.000Z",
+    "updatedAt": "2026-04-07T16:45:00.000Z",
+    "status": "aguardando_pagamento",
+    "customer": {
+      "name": "João Pedro Oliveira",
+      "email": "joao.oliveira@email.com",
+      "phone": "(21) 99876-5432",
+      "cpf": "987.654.321-00",
+      "isPJ": false
+    },
+    "shippingAddress": {
+      "cep": "20040-020",
+      "street": "Rua do Ouvidor",
+      "number": "50",
+      "complement": "",
+      "neighborhood": "Centro",
+      "city": "Rio de Janeiro",
+      "state": "RJ"
+    },
+    "shipping": {
+      "type": "Transportadora Padrão",
+      "price": 149.9,
+      "estimatedDays": "10 a 15 dias úteis"
+    },
+    "payment": {
+      "method": "pix",
+      "pixDiscountApplied": 299.5
+    },
+    "items": [
+      {
+        "productId": "kit-solar-3kwh-residencial",
+        "name": "Kit Solar 3kWh Residencial",
+        "brand": "LONGi",
+        "image": "/products/kit-3kwh.jpg",
+        "unitPrice": 5990,
+        "quantity": 1,
+        "power": "3kWh",
+        "category": "residencial"
+      }
+    ],
+    "pricing": {
+      "subtotal": 5990,
+      "discount": 0,
+      "couponCode": null,
+      "shipping": 149.9,
+      "pixDiscount": 299.5,
+      "total": 5840.4
+    },
+    "timeline": [
+      {
+        "id": "t1",
+        "at": "2026-04-07T16:45:00.000Z",
+        "title": "Pedido registrado",
+        "description": "Recebemos seu pedido e enviamos a confirmação por e-mail."
+      },
+      {
+        "id": "t2",
+        "at": "2026-04-07T16:45:00.000Z",
+        "title": "Aguardando pagamento PIX",
+        "description": "Finalize o pagamento em até 30 minutos após gerar o QR Code."
+      }
+    ]
+  },
+  {
+    "id": "IS-MOCK-DEMO-003",
+    "orderNumber": "ISMOCK10C",
+    "createdAt": "2026-04-02T11:00:00.000Z",
+    "updatedAt": "2026-04-08T08:30:00.000Z",
+    "status": "enviado",
+    "customer": {
+      "name": "Tech Solutions LTDA",
+      "email": "compras@techsolutions.com.br",
+      "phone": "(19) 3456-7890",
+      "cpf": "111.222.333-44",
+      "isPJ": true,
+      "cnpj": "12.345.678/0001-90",
+      "razaoSocial": "Tech Solutions Comércio e Serviços LTDA"
+    },
+    "shippingAddress": {
+      "cep": "13010-111",
+      "street": "Rua Júlio de Mesquita",
+      "number": "500",
+      "complement": "Galpão 2",
+      "neighborhood": "Centro",
+      "city": "Campinas",
+      "state": "SP"
+    },
+    "shipping": {
+      "type": "Frete Grátis",
+      "price": 0,
+      "estimatedDays": "10 a 15 dias úteis"
+    },
+    "payment": {
+      "method": "credit",
+      "installments": 6,
+      "cardLast4": "8888",
+      "cardBrand": "Cartão"
+    },
+    "items": [
+      {
+        "productId": "kit-solar-10kwh-comercial",
+        "name": "Kit Solar 10kWh Comercial",
+        "brand": "LONGi Hi-MO",
+        "image": "/products/kit-10kwh.jpg",
+        "unitPrice": 16800,
+        "quantity": 1,
+        "power": "10kWh",
+        "category": "comercial"
+      }
+    ],
+    "pricing": {
+      "subtotal": 16800,
+      "discount": 500,
+      "couponCode": "SOLAR500",
+      "shipping": 0,
+      "pixDiscount": 0,
+      "total": 16300
+    },
+    "timeline": [
+      {
+        "id": "t1",
+        "at": "2026-04-02T11:00:00.000Z",
+        "title": "Pedido registrado",
+        "description": "Recebemos seu pedido e enviamos a confirmação por e-mail."
+      },
+      {
+        "id": "t2",
+        "at": "2026-04-02T11:05:00.000Z",
+        "title": "Pagamento aprovado",
+        "description": "Transação no cartão concluída com sucesso."
+      },
+      {
+        "id": "t3",
+        "at": "2026-04-03T14:00:00.000Z",
+        "title": "Em separação",
+        "description": "Equipe está conferindo e embalando os itens."
+      },
+      {
+        "id": "adm-1",
+        "at": "2026-04-08T08:30:00.000Z",
+        "title": "Enviado",
+        "description": "Status atualizado pela equipe InforSolar."
+      }
+    ]
+  }
+]
